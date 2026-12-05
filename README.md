@@ -146,7 +146,7 @@ A：可以导出后自行发布，但**请确保你拥有原素材的授权**，
 
 - GitHub 发布页：<https://github.com/lingxiaoyiyu-hub/LingCraft-Release/releases>
 
-- 当前版本：v6.1.1（2026-12-03）
+- 当前版本：v6.1.2（2026-12-05）
 
 - 授权渠道：官网 xcbot.cyou
 
